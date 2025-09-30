@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Edwin08&label=Profile%20views&color=0e75b6&style=flat" alt="Edwin08" />
+</p>
 
-<!--
-**Edwin08/Edwin08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Edwin</h1>
+<h3 align="center">A passionate Frontend Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&center=true&vCenter=true&width=435&lines=Frontend+Developer;Code.+Design.+Build.;Let%E2%80%99s+walk+and+work+together+%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 About Me
+
+- 👨‍💻 I’m focused on building sleek UIs with modern frontend tools  
+- 🏃 I love walking — clears my mind and inspires my workflow  
+- 👯 I’m open to collaborating on web apps and frontend systems  
+- 🎯 My goal: Build interfaces that feel like magic ✨  
+
+---
